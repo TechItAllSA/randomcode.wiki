@@ -1,1 +1,3 @@
-Welcome to the randomcode wiki!
+Welcome to the **Random Code** wiki!
+
+Adding more soon!
